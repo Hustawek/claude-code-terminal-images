@@ -1,0 +1,6 @@
+{
+  "name": "chat-pictures",
+  "version": "0.1.0",
+  "description": "show_image: full-resolution pictures in the Claude Code chat over mosh or ssh, drawn by iTerm2 with kitty Unicode placeholders.",
+  "license": "MIT"
+}
